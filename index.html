@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Holls Restaurant</title>
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+  <header>
+    <div class="logo">Holls <span>Restaurant</span></div>
+    <nav>
+      <a href="#home">Bosh sahifa</a>
+      <a href="#menu">Menyu</a>
+      <a href="#about">Biz haqimizda</a>
+      <a href="#contact">Aloqa</a>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <h1>Holls Restaurant</h1>
+    <p>Taom san'atini his eting - har bir luqma bir hikoya.</p>
+    <button onclick="document.getElementById('menu').scrollIntoView({behavior:'smooth'})">
+      🍽 Menyu
+    </button>
+  </section>
+
+  <section id="menu" class="menu">
+    <h2>Bizning Menyumiz</h2>
+    <div class="menu-grid">
+      <div class="dish">
+        <img src="./steak.png" alt="Steak">
+        <h3>Grill Steak</h3>
+        <p>Sog'lom va shirali mol go'shti grilda pishirilgan.</p>
+        <span> 567.000 so'm </span>
+      </div>
+      <div class="dish">
+        <img src="./salad.png" alt="Salad">
+        <h3>Fresh Salad</h3>
+        <p>Yangi sabzavotlar, limon sousi va sirka bilan.</p>
+        <span> 120.700 so'm </span>
+      </div>
+      <div class="dish">
+        <img src="./pasta italian.png" alt="Pasta">
+        <h3>Italian Pasta</h3>
+        <p>Qo'lda tayyorlangan makaron, tomatli sous bilan.</p>
+        <span> 200.500 so'm </span>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <h2>Biz haqimizda</h2>
+    <p>
+      Holls Restaurant — bu shunchaki restoran emas, bu taomlar orqali
+      his-tuyg'ularni yetkazish san'ati. Biz eng yaxshi ingredientlardan foydalangan holda,
+      sizga unutilmas lazzatlarni taqdim etamiz.
+    </p>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Aloqa</h2>
+    <p>📍 Toshkent, Yangi O'zbekiston </p>
+    <p>📞 +998 99 999 99 99 </p>
+    <p>✉️ info@holls.uz</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Holls Restaurant | Barcha huquqlar himoyalangan</p>
+  </footer>
+</body>
+</html>
